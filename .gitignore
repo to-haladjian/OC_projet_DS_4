@@ -1,0 +1,10 @@
+# Local environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# HR data (not distributed)
+data/
+
+# Windows download metadata
+*:Zone.Identifier
